@@ -1,9 +1,3 @@
-<!--
-  This file belongs in a repository named EXACTLY `umairshoaiby` (same as your username).
-  GitHub renders the README of that special repo at the top of your profile page.
-  To publish: create a new public repo called `umairshoaiby`, add this README.md, push.
--->
-
 <h1 align="center">Hi, I'm Umair 👋</h1>
 
 <p align="center">
