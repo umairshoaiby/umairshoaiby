@@ -35,12 +35,13 @@ way a product leader thinks: what's the problem, why does it matter, what are th
 
 | Project | What it is |
 |---|---|
+| **[ai-agents-for-semiconductor](https://github.com/umairshoaiby/ai-agents-for-semiconductor)** ⭐ | Flagship — runnable AI agents for semiconductor & hardware NPI. First example: a **post-silicon validation gate-review copilot** that reconciles a validation plan against Jira, computes calibrated confidence, flags tracking gaps, and ships with a clickable UI **and a trustworthy-AI evaluation harness** |
 | **[token-dashboard-ui](https://github.com/umairshoaiby/token-dashboard-ui)** | One-click Windows app that turns Claude Code sessions into clear token-cost analytics, with local recommendations to spend fewer tokens |
 | **[ai-skills](https://github.com/umairshoaiby/ai-skills)** | A collection of reusable Claude skills (Claude Code + claude.ai) — first skill: handoff |
 | **[sequence-game](https://github.com/umairshoaiby/sequence-game)** | A small, self-contained browser game — JavaScript, runs from a clone |
 
-> 🔧 **In progress:** `ai-agents-for-semiconductor` — runnable AI agents for
-> post-silicon validation, datasheet extraction, and NPI gate reviews. Shipping now.
+> 🧭 **Why this mix:** the flagship shows depth in my niche (AI for hard-tech), while the
+> tools and skills show I ship runnable, product-minded work — not slideware.
 
 ### 🎓 Credentials
 
