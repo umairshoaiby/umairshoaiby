@@ -28,7 +28,7 @@ Every chip has to earn its way through five gates. Open one to see what I lock d
 
 - Program scope, integrated schedule and qualification plan
 - A cost plan built with finance, then tracked to keep the program on budget
-- People and equipment planned from the shared resource pool, with conflicts resolved before they hit the schedule
+- Resources planned from the shared pool, with conflicts resolved before they hit the schedule
 
 </details>
 
@@ -37,7 +37,7 @@ Every chip has to earn its way through five gates. Open one to see what I lock d
 <br>
 
 - Silicon bring-up and validation, tracked against the plan
-- Risks named early, each with an owner and a mitigation
+- Risks named early and worked down to a mitigation
 - **AI that helps:** [Post-Silicon Validation Copilot](https://github.com/umairshoaiby/ai-agents-for-semiconductor/tree/main/post-silicon-validation-copilot) finds the coverage gaps before the gate review does
 
 </details>
@@ -68,7 +68,7 @@ Every chip has to earn its way through five gates. Open one to see what I lock d
 
 - Ramp schedules and manufacturing bottlenecks worked through with fab and assembly houses
 - Yield and test time, where a product engineering background pays off
-- One point of contact between customers, sales and engineering
+- I act as the main link between customers, sales and engineering
 
 </details>
 
