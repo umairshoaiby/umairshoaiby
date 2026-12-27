@@ -158,7 +158,7 @@ python copilot.py --jira sample_data/jira_export.csv --no-llm --report readout.m
 
 ## Why you can trust the AI
 
-The numbers a leader acts on are calculated, never written by a model. The AI explains them, a check removes what the evidence doesn't support, and a person signs off.
+In these copilots, the numbers a leader acts on are calculated, never written by a model. The AI explains them, a check removes what the evidence doesn't support, and a person signs off.
 
 ```mermaid
 flowchart LR
@@ -168,6 +168,8 @@ flowchart LR
     D -- "not supported" --> C
     D -- "supported" --> E["Program manager<br>signs off"]
     E --> F["Executive update"]
+    F ~~~ G[" "]
+    style G fill:none,stroke:none,color:transparent
 ```
 
 This is what I bring to PMO work: start from the business need, pick the use cases worth doing, evaluate the results, then put what works into daily use with AI governance built in.
