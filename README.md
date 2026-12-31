@@ -8,7 +8,7 @@
 
 ### I take silicon from test chip to high-volume production, and I build the AI that helps a PMO run it.
 
-I'm a Senior Staff Program Manager at Cirrus Logic in Austin, Texas, and a former product engineer at Broadcom, Qualcomm and Infineon. I lead global cross-functional teams without direct authority, and I manage schedule, cost, resources and risk.
+I'm a Senior Staff Program Manager at Cirrus Logic in Austin, Texas, and a former product engineer at Broadcom, Qualcomm and Infineon. I lead global cross-functional teams without direct authority, and I manage schedule, cost, resources and risk. I'm certified in AI, project management and Scrum (PMI-CPMAI, CAPM, CSM, PMD and PMC), with an M.S. in Electrical Engineering.
 
 **Jump to:** [Scoreboard](#scoreboard) | [Walk a program with me](#walk-a-program-with-me) | [Ask the PMO a question](#ask-the-pmo-a-question) | [Why you can trust the AI](#why-you-can-trust-the-ai) | [Experience](#experience-and-credentials)
 
